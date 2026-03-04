@@ -150,12 +150,12 @@ const dayFmt   = new Intl.DateTimeFormat('en', { day: 'numeric', timeZone: 'UTC'
       *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
       :root {
-        --bg:         #0f0f0f;
-        --surface:    #181818;
-        --border:     #2a2a2a;
-        --text:       #e8e0d4;
-        --text-muted: #8a8078;
-        --accent:     #b39dcc;
+        --bg:         #f7f3ed;
+        --surface:    #ede8de;
+        --border:     #c8bdb0;
+        --text:       #1e1810;
+        --text-muted: #6a5a48;
+        --accent:     #5e3d82;
         --font:       'EB Garamond', Georgia, serif;
       }
 
@@ -233,7 +233,7 @@ const dayFmt   = new Intl.DateTimeFormat('en', { day: 'numeric', timeZone: 'UTC'
       }
       .day-num { display: block; font-size: 0.72rem; color: var(--text-muted); margin-bottom: 0.25rem; line-height: 1; }
       .day-num.month-start { color: var(--accent); font-style: italic; }
-      .cal-event { display: -webkit-box; font-size: 0.7rem; line-height: 1.3; color: var(--accent); background: #1e1825; border-left: 2px solid var(--accent); padding: 0.1rem 0.3rem; margin-bottom: 0.15rem; border-radius: 2px; overflow: hidden; white-space: normal; word-break: break-word; -webkit-line-clamp: 3; -webkit-box-orient: vertical; cursor: default; }
+      .cal-event { display: -webkit-box; font-size: 0.7rem; line-height: 1.3; color: var(--accent); background: #e8dff2; border-left: 2px solid var(--accent); padding: 0.1rem 0.3rem; margin-bottom: 0.15rem; border-radius: 2px; overflow: hidden; white-space: normal; word-break: break-word; -webkit-line-clamp: 3; -webkit-box-orient: vertical; cursor: default; }
       .evt-time { font-size: 0.62rem; color: var(--text-muted); margin-right: 0.25rem; }
 
       /* ── Desktop: show grid, hide agenda ── */
@@ -268,7 +268,7 @@ const dayFmt   = new Intl.DateTimeFormat('en', { day: 'numeric', timeZone: 'UTC'
         height: 2rem;
         gap: 0.3rem;
         background: none;
-        border: 1px solid var(--accent-dim, #6b5080);
+        border: 1px solid var(--accent);
         color: var(--accent);
         font-family: var(--font);
         font-size: 0.78rem;
@@ -280,7 +280,7 @@ const dayFmt   = new Intl.DateTimeFormat('en', { day: 'numeric', timeZone: 'UTC'
         transition: background 0.15s, border-color 0.15s, color 0.15s;
         white-space: nowrap;
       }
-      .subscribe-btn:hover, .copy-btn:hover { background: #1e1825; border-color: var(--accent); }
+      .subscribe-btn:hover, .copy-btn:hover { background: #e8dff2; border-color: var(--accent); }
       .copy-btn.copied { color: #7ec87e; border-color: #7ec87e; }
     </style>
   </head>
